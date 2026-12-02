@@ -1,0 +1,6 @@
+{
+  "appId": "br.com.gabaritofacil.app",
+  "appName": "Gabarito Fácil",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
